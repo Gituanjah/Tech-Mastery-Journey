@@ -31,6 +31,7 @@ My objective is to build a strong foundation through consistent learning and by 
 The following projects form part of my long-term learning roadmap. They will evolve over time as I acquire new skills and explore different areas of software engineering.
 
 - Personal Portfolio Website
+- Cake Booking System
 - Student Management System
 - Library Management System
 - Expense Tracker
